@@ -26,9 +26,12 @@ namespace internal_AM
         {
             myclass obj = new myclass();
             obj.display();
-           // class1 c1 = new class1();
-           // c1.meth1();
-           // Console.WriteLine(c1.name);
+            //class1 c1 = new class1();
+            //c1.meth1();
+            // Console.WriteLine(c1.name);
+
+            class2 obj1 = new class2();
+            //obj1.meth2();
         }
     }
 }

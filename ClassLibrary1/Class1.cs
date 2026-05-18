@@ -15,4 +15,13 @@ namespace ClassLibrary1
             Console.WriteLine("Name is:" + name);
         }
     }
+    public class class2
+    {
+        internal string name1;
+        internal void meth1()
+        {
+            name1 = "ABC";
+            Console.WriteLine("Name is:" + name1);
+        }
+    }
 }
